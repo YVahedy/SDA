@@ -1,6 +1,6 @@
 # SDA - OBE System (Qt)
 
-A desktop **Outcome-Based Education (OBE)** management system built with **C++17** and **Qt Widgets** (Qt Creator project).
+A desktop **Objective-Based Education (OBE)** management system built with **C++17** and **Qt Widgets** (Qt Creator project).
 
 The application lets users manage OBE data through a GUI hierarchy:
 
